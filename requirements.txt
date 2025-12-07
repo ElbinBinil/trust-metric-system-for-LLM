@@ -1,0 +1,10 @@
+numpy
+pandas
+torch
+transformers
+datasets
+accelerate
+spacy
+sentence-transformers
+pygments
+tqdm
